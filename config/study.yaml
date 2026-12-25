@@ -1,0 +1,71 @@
+# The study design. Every analysis choice that could change a number lives here or in DECISIONS.md.
+treatment_start: 2025-01-05
+
+windows:                       # inclusive start, exclusive end; Sundays, to match weekly data
+  holdout: [2023-01-01, 2024-01-07]     # never used by the DiD estimate, only to test it
+  baseline: [2024-01-07, 2025-01-05]
+  year_one: [2025-01-05, 2026-01-04]    # headline window
+  first_half: [2025-01-05, 2025-07-06]
+  year_two: [2026-01-04, null]          # to the latest data
+
+min_dip: 0.3        # a unit-week below 30% of the unit's median counts as a service disruption
+max_dip_periods: 3  # units with more disrupted periods than this in the window are excluded
+placebo_draws: 200
+seed: 20250105
+
+outcomes:
+  subway:
+    label: Subway entries, stations inside the zone
+    unit_noun: stations
+    frequency: weekly
+    min_baseline: 500
+    treated: in_zone
+    primary_control: low_exposure
+    controls:
+      low_exposure: Outside, few zone-bound riders
+      all_outside: All stations outside the zone
+      outer_boroughs: Brooklyn, Queens and Bronx stations
+      upper_manhattan: Manhattan stations above 60th Street
+      high_exposure: Outside, many zone-bound riders
+  crossings:
+    label: Vehicles through the two MTA tunnels into the zone
+    unit_noun: crossings
+    frequency: weekly
+    min_baseline: 0
+    treated: zone_tunnels
+    primary_control: outer_bridges
+    controls:
+      outer_bridges: Bridges that do not touch Manhattan
+      all_other: All other MTA bridges
+  taxi_speeds:
+    label: Uber and Lyft speeds on short trips within the zone
+    unit_noun: taxi zones
+    frequency: weekly
+    min_baseline: 50
+    treated: in_zone
+    primary_control: outer_boroughs
+    controls:
+      outer_boroughs: Taxi zones in Brooklyn, Queens and the Bronx
+      upper_manhattan: Manhattan taxi zones above 60th Street
+      all_outside: All taxi zones outside the pricing zone
+  bus_speeds:
+    label: Bus speeds on route segments inside the zone
+    unit_noun: route segments
+    frequency: monthly
+    min_baseline: 0
+    treated: in_zone
+    primary_control: other_routes
+    controls:
+      other_routes: Routes that never enter the zone
+      same_routes: Outside segments of the same routes
+  subway_system:
+    label: Total subway trips, New York vs other US rail systems
+    unit_noun: rail systems
+    frequency: monthly
+    min_baseline: 1000000   # trips a month
+    treated: new_york
+    primary_control: us_rail
+    controls:
+      us_rail: US heavy, light and commuter rail outside the New York area
+      us_rail_ex_dc: The same without Washington, DC (federal return-to-office in 2025)
+      us_metros: US heavy rail (metros) outside the New York area
