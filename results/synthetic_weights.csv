@@ -1,0 +1,588 @@
+outcome,method,unit,name,weight
+subway,sc,175,"Hoyt-Schermerhorn Sts (A,C,G)",0.16458
+subway,sc,452,90 St-Elmhurst Av (7),0.14717
+subway,sc,279,"Sutphin Blvd-Archer Av-JFK Airport (E,J,Z)",0.12580
+subway,sc,336,"Hoyt St (2,3)",0.10164
+subway,sc,337,"Nevins St (2,3,4,5)",0.09843
+subway,sc,636,"Jay St-MetroTech (A,C,F,R)",0.07919
+subway,sc,424,"Pelham Pkwy (2,5)",0.05932
+subway,sc,58,"Coney Island-Stillwell Av (D,F,N,Q)",0.04105
+subway,sc,439,"125 St (2,3)",0.03684
+subway,sc,133,Atlantic Av (L),0.03037
+subway,sc,365,Castle Hill Av (6),0.02773
+subway,sc,31,25 St (R),0.02241
+subway,sc,98,"Flushing Av (M,J)",0.02227
+subway,sc,455,69 St (7),0.02004
+subway,sc,250,Kings Hwy (F),0.01246
+subway,sc,447,Flushing-Main St (7),0.01068
+subway,sdid,336,"Hoyt St (2,3)",0.00759
+subway,sdid,375,Cypress Av (6),0.00750
+subway,sdid,636,"Jay St-MetroTech (A,C,F,R)",0.00723
+subway,sdid,279,"Sutphin Blvd-Archer Av-JFK Airport (E,J,Z)",0.00722
+subway,sdid,447,Flushing-Main St (7),0.00718
+subway,sdid,257,Sutphin Blvd (F),0.00709
+subway,sdid,250,Kings Hwy (F),0.00709
+subway,sdid,65,79 St (D),0.00705
+subway,sdid,434,"3 Av-149 St (2,5)",0.00704
+subway,sdid,337,"Nevins St (2,3,4,5)",0.00703
+subway,sdid,439,"125 St (2,3)",0.00702
+subway,sdid,399,68 St-Hunter College (6),0.00698
+subway,sdid,621,"Broadway Junction (A,C,J,Z,L)",0.00694
+subway,sdid,392,"125 St (4,5,6)",0.00693
+subway,sdid,133,Atlantic Av (L),0.00693
+subway,sdid,78,Avenue U (N),0.00690
+subway,sdid,175,"Hoyt-Schermerhorn Sts (A,C,G)",0.00690
+subway,sdid,255,169 St (F),0.00687
+subway,sdid,452,90 St-Elmhurst Av (7),0.00687
+subway,sdid,79,86 St (N),0.00684
+subway,sdid,297,215 St (1),0.00683
+subway,sdid,455,69 St (7),0.00679
+subway,sdid,183,Rockaway Av (C),0.00677
+subway,sdid,77,Kings Hwy (N),0.00676
+subway,sdid,280,Jamaica-Van Wyck (E),0.00676
+subway,sdid,32,"36 St (D,N,R)",0.00675
+subway,sdid,186,Van Siclen Av (C),0.00674
+subway,sdid,450,103 St-Corona Plaza (7),0.00673
+subway,sdid,384,Burnside Av (4),0.00673
+subway,sdid,71,8 Av (N),0.00672
+subway,sdid,617,"Atlantic Av-Barclays Ctr (2,3,4,5,B,D,N,Q,R)",0.00672
+subway,sdid,58,"Coney Island-Stillwell Av (D,F,N,Q)",0.00670
+subway,sdid,604,"161 St-Yankee Stadium (4,B,D)",0.00670
+subway,sdid,278,"Jamaica Center-Parsons/Archer (E,J,Z)",0.00669
+subway,sdid,98,"Flushing Av (M,J)",0.00668
+subway,sdid,82,"104 St (J,Z)",0.00668
+subway,sdid,75,20 Av (N),0.00667
+subway,sdid,188,"Euclid Av (A,C)",0.00666
+subway,sdid,608,"4 Av-9 St (F,G,R)",0.00665
+subway,sdid,605,"168 St-Washington Hts (1,A,C)",0.00664
+subway,sdid,86,Cypress Hills (J),0.00663
+subway,sdid,345,"Crown Hts-Utica Av (3,4)",0.00663
+subway,sdid,365,Castle Hill Av (6),0.00662
+subway,sdid,141,Park Pl (S),0.00662
+subway,sdid,31,25 St (R),0.00661
+subway,sdid,264,"Woodhaven Blvd (M,R)",0.00661
+subway,sdid,35,"59 St (N,R)",0.00660
+subway,sdid,451,Junction Blvd (7),0.00660
+subway,sdid,391,"138 St-Grand Concourse (4,5)",0.00658
+subway,sdid,421,"Gun Hill Rd (2,5)",0.00656
+subway,sdid,426,"E 180 St (2,5)",0.00655
+subway,sdid,61,50 St (D),0.00654
+subway,sdid,364,Zerega Av (6),0.00653
+subway,sdid,424,"Pelham Pkwy (2,5)",0.00651
+subway,sdid,348,Rockaway Av (3),0.00650
+subway,sdid,359,"Flatbush Av-Brooklyn College (2,5)",0.00650
+subway,sdid,245,18 Av (F),0.00650
+subway,sdid,36,Bay Ridge Av (R),0.00648
+subway,sdid,244,Ditmas Av (F),0.00647
+subway,sdid,60,Fort Hamilton Pkwy (D),0.00646
+subway,sdid,378,Woodlawn (4),0.00646
+subway,sdid,38,86 St (R),0.00645
+subway,sdid,353,"President St-Medgar Evers College (2,5)",0.00644
+subway,sdid,76,Bay Pkwy (N),0.00643
+subway,sdid,54,"Sheepshead Bay (B,Q)",0.00641
+subway,sdid,238,"Smith-9 Sts (F,G)",0.00641
+subway,sdid,343,Nostrand Av (3),0.00640
+subway,sdid,81,111 St (J),0.00640
+subway,sdid,62,55 St (D),0.00640
+subway,sdid,90,"Van Siclen Av (J,Z)",0.00638
+subway,sdid,385,176 St (4),0.00635
+subway,sdid,430,"Simpson St (2,5)",0.00635
+subway,sdid,615,"62 St/New Utrecht Av (D,N)",0.00634
+subway,sdid,51,"Kings Hwy (B,Q)",0.00634
+subway,sdid,416,Wakefield-241 St (2),0.00633
+subway,sdid,243,"Church Av (F,G)",0.00632
+subway,sdid,192,Rockaway Blvd (A),0.00632
+subway,sdid,74,18 Av (N),0.00631
+subway,sdid,185,Liberty Av (C),0.00631
+subway,sdid,256,Parsons Blvd (F),0.00631
+subway,sdid,344,Kingston Av (3),0.00630
+subway,sdid,429,"Freeman St (2,5)",0.00626
+subway,sdid,91,"Alabama Av (J,Z)",0.00626
+subway,sdid,248,Avenue N (F),0.00625
+subway,sdid,88,"Norwood Av (J,Z)",0.00625
+subway,sdid,603,"149 St-Hostos (2,4,5)",0.00623
+subway,sdid,136,New Lots Av (L),0.00621
+subway,sdid,349,Junius St (3),0.00620
+subway,sdid,55,"Brighton Beach (B,Q)",0.00619
+subway,sdid,187,Shepherd Av (C),0.00618
+subway,sdid,433,"Jackson Av (2,5)",0.00617
+subway,sdid,351,Van Siclen Av (3),0.00615
+subway,sdid,360,Pelham Bay Park (6),0.00615
+subway,sdid,376,Brook Av (6),0.00614
+subway,sdid,34,53 St (R),0.00614
+subway,sdid,48,Avenue H (Q),0.00613
+subway,sdid,432,"Prospect Av (2,5)",0.00613
+subway,sdid,272,"36 St (M,R)",0.00611
+subway,sdid,346,Sutter Av-Rutland Rd (3),0.00610
+subway,sdid,425,"Bronx Park East (2,5)",0.00609
+subway,sdid,49,Avenue J (Q),0.00608
+subway,sdid,347,Saratoga Av (3),0.00607
+subway,sdid,137,East 105 St (L),0.00607
+subway,sdid,70,Bay 50 St (D),0.00604
+subway,sdid,427,"West Farms Sq-E Tremont Av (2,5)",0.00603
+subway,sdid,80,"121 St (J,Z)",0.00603
+subway,sdid,33,45 St (R),0.00603
+subway,sdid,373,E 149 St (6),0.00602
+subway,sdid,386,Mt Eden Av (4),0.00600
+subway,sdid,372,Longwood Av (6),0.00599
+subway,sdid,395,103 St (6),0.00595
+subway,sdid,135,Livonia Av (L),0.00594
+subway,sdid,377,3 Av-138 St (6),0.00592
+subway,sdid,460,33 St-Rawson St (7),0.00591
+subway,sdid,87,"Crescent St (J,Z)",0.00591
+subway,sdid,134,Sutter Av (L),0.00590
+subway,sdid,422,"Burke Av (2,5)",0.00588
+subway,sdid,423,"Allerton Av (2,5)",0.00587
+subway,sdid,220,"155 St (B,D)",0.00587
+subway,sdid,50,Avenue M (Q),0.00586
+subway,sdid,383,183 St (4),0.00585
+subway,sdid,380,Bedford Park Blvd-Lehman College (4),0.00585
+subway,sdid,352,New Lots Av (3),0.00585
+subway,sdid,387,170 St (4),0.00584
+subway,sdid,295,231 St (1),0.00584
+subway,sdid,370,Whitlock Av (6),0.00583
+subway,sdid,299,Dyckman St (1),0.00583
+subway,sdid,456,61 St-Woodside (7),0.00581
+subway,sdid,369,Elder Av (6),0.00577
+subway,sdid,374,E 143 St-St Mary's St (6),0.00576
+subway,sdid,247,Bay Pkwy (F),0.00575
+subway,sdid,296,Marble Hill-225 St (1),0.00574
+subway,sdid,419,"225 St (2,5)",0.00574
+subway,sdid,371,Hunts Point Av (6),0.00570
+subway,sdid,388,167 St (4),0.00566
+subway,sdid,196,Aqueduct Racetrack (A),0.00565
+subway,sdid,428,"174 St (2,5)",0.00563
+subway,sdid,350,Pennsylvania Av (3),0.00562
+subway,sdid,431,"Intervale Av (2,5)",0.00561
+subway,sdid,298,207 St (1),0.00561
+subway,sdid,246,Avenue I (F),0.00554
+subway,sdid,300,191 St (1),0.00552
+subway,sdid,301,181 St (1),0.00552
+subway,sdid,417,"Nereid Av (2,5)",0.00549
+subway,sdid,89,Cleveland St (J),0.00548
+subway,sdid,368,Morrison Av-Soundview (6),0.00547
+subway,sdid,418,"233 St (2,5)",0.00541
+subway,sdid,382,Fordham Rd (4),0.00536
+subway,sdid,379,Mosholu Pkwy (4),0.00536
+subway,sdid,381,Kingsbridge Rd (4),0.00534
+subway,sdid,420,"219 St (2,5)",0.00534
+subway,sdid,449,111 St (7),0.00503
+subway,sdid,223,"Lexington Av/63 St (M,Q)",0.00470
+subway,sdid,57,"W 8 St-NY Aquarium (F,Q)",0.00417
+subway,sdid,453,82 St-Jackson Hts (7),0.00416
+subway,sdid,363,Westchester Sq-E Tremont Av (6),0.00414
+subway,sdid,85,"75 St-Elderts Ln (J,Z)",0.00400
+subway,sdid,251,Avenue U (F),0.00333
+subway,sdid,443,Baychester Av (5),0.00306
+subway,sdid,56,Ocean Pkwy (Q),0.00294
+subway,sdid,291,Clinton-Washington Avs (G),0.00288
+subway,sdid,442,Eastchester-Dyre Av (5),0.00282
+subway,sdid,292,Fulton St (G),0.00258
+subway,sdid,253,Neptune Av (F),0.00218
+subway,sdid,252,Avenue X (F),0.00211
+crossings,sc,Cross Bay Bridge,Cross Bay Bridge,0.53259
+crossings,sc,Bronx - Whitestone Bridge,Bronx - Whitestone Bridge,0.30594
+crossings,sc,Verrazzano - Narrows Bridge,Verrazzano - Narrows Bridge,0.13674
+crossings,sc,Throgs Neck Bridge,Throgs Neck Bridge,0.02473
+crossings,sdid,Cross Bay Bridge,Cross Bay Bridge,0.20876
+crossings,sdid,Bronx - Whitestone Bridge,Bronx - Whitestone Bridge,0.20139
+crossings,sdid,Verrazzano - Narrows Bridge,Verrazzano - Narrows Bridge,0.19955
+crossings,sdid,Marine Parkway Bridge,Marine Parkway Bridge,0.19560
+crossings,sdid,Throgs Neck Bridge,Throgs Neck Bridge,0.19471
+taxi_speeds,sc,112,Greenpoint,0.28020
+taxi_speeds,sc,138,LaGuardia Airport,0.25496
+taxi_speeds,sc,33,Brooklyn Heights,0.19083
+taxi_speeds,sc,179,Old Astoria,0.14913
+taxi_speeds,sc,54,Columbia Street,0.06306
+taxi_speeds,sc,208,Schuylerville/Edgewater Park,0.03291
+taxi_speeds,sc,184,Pelham Bay Park,0.02892
+taxi_speeds,sdid,33,Brooklyn Heights,0.01000
+taxi_speeds,sdid,54,Columbia Street,0.00991
+taxi_speeds,sdid,138,LaGuardia Airport,0.00990
+taxi_speeds,sdid,112,Greenpoint,0.00986
+taxi_speeds,sdid,256,Williamsburg (South Side),0.00908
+taxi_speeds,sdid,65,Downtown Brooklyn/MetroTech,0.00903
+taxi_speeds,sdid,216,South Ozone Park,0.00885
+taxi_speeds,sdid,66,DUMBO/Vinegar Hill,0.00882
+taxi_speeds,sdid,208,Schuylerville/Edgewater Park,0.00879
+taxi_speeds,sdid,255,Williamsburg (North Side),0.00874
+taxi_speeds,sdid,179,Old Astoria,0.00853
+taxi_speeds,sdid,52,Cobble Hill,0.00840
+taxi_speeds,sdid,40,Carroll Gardens,0.00837
+taxi_speeds,sdid,25,Boerum Hill,0.00833
+taxi_speeds,sdid,189,Prospect Heights,0.00816
+taxi_speeds,sdid,10,Baisley Park,0.00805
+taxi_speeds,sdid,190,Prospect Park,0.00802
+taxi_speeds,sdid,183,Pelham Bay,0.00802
+taxi_speeds,sdid,223,Steinway,0.00793
+taxi_speeds,sdid,250,Westchester Village/Unionport,0.00790
+taxi_speeds,sdid,146,Long Island City/Queens Plaza,0.00788
+taxi_speeds,sdid,242,Van Nest/Morris Park,0.00785
+taxi_speeds,sdid,132,JFK Airport,0.00775
+taxi_speeds,sdid,195,Red Hook,0.00774
+taxi_speeds,sdid,49,Clinton Hill,0.00772
+taxi_speeds,sdid,7,Astoria,0.00772
+taxi_speeds,sdid,34,Brooklyn Navy Yard,0.00770
+taxi_speeds,sdid,185,Pelham Parkway,0.00753
+taxi_speeds,sdid,97,Fort Greene,0.00751
+taxi_speeds,sdid,58,Country Club,0.00749
+taxi_speeds,sdid,32,Bronxdale,0.00749
+taxi_speeds,sdid,181,Park Slope,0.00743
+taxi_speeds,sdid,218,Springfield Gardens North,0.00733
+taxi_speeds,sdid,184,Pelham Bay Park,0.00731
+taxi_speeds,sdid,80,East Williamsburg,0.00729
+taxi_speeds,sdid,201,Rockaway Park,0.00727
+taxi_speeds,sdid,145,Long Island City/Hunters Point,0.00727
+taxi_speeds,sdid,101,Glen Oaks,0.00723
+taxi_speeds,sdid,207,Saint Michaels Cemetery/Woodside,0.00717
+taxi_speeds,sdid,17,Bedford,0.00714
+taxi_speeds,sdid,3,Allerton/Pelham Gardens,0.00708
+taxi_speeds,sdid,37,Bushwick South,0.00708
+taxi_speeds,sdid,36,Bushwick North,0.00700
+taxi_speeds,sdid,106,Gowanus,0.00695
+taxi_speeds,sdid,225,Stuyvesant Heights,0.00682
+taxi_speeds,sdid,182,Parkchester,0.00680
+taxi_speeds,sdid,248,West Farms/Bronx River,0.00678
+taxi_speeds,sdid,117,Hammels/Arverne,0.00676
+taxi_speeds,sdid,219,Springfield Gardens South,0.00671
+taxi_speeds,sdid,203,Rosedale,0.00666
+taxi_speeds,sdid,61,Crown Heights North,0.00662
+taxi_speeds,sdid,200,Riverdale/North Riverdale/Fieldston,0.00662
+taxi_speeds,sdid,126,Hunts Point,0.00659
+taxi_speeds,sdid,212,Soundview/Bruckner,0.00659
+taxi_speeds,sdid,213,Soundview/Castle Hill,0.00658
+taxi_speeds,sdid,257,Windsor Terrace,0.00658
+taxi_speeds,sdid,215,South Jamaica,0.00646
+taxi_speeds,sdid,86,Far Rockaway,0.00643
+taxi_speeds,sdid,193,Queensbridge/Ravenswood,0.00637
+taxi_speeds,sdid,260,Woodside,0.00636
+taxi_speeds,sdid,124,Howard Beach,0.00636
+taxi_speeds,sdid,226,Sunnyside,0.00624
+taxi_speeds,sdid,85,Erasmus,0.00623
+taxi_speeds,sdid,177,Ocean Hill,0.00622
+taxi_speeds,sdid,63,Cypress Hills,0.00621
+taxi_speeds,sdid,150,Manhattan Beach,0.00621
+taxi_speeds,sdid,62,Crown Heights South,0.00619
+taxi_speeds,sdid,31,Bronx Park,0.00619
+taxi_speeds,sdid,188,Prospect-Lefferts Gardens,0.00617
+taxi_speeds,sdid,83,Elmhurst/Maspeth,0.00612
+taxi_speeds,sdid,131,Jamaica Estates,0.00610
+taxi_speeds,sdid,174,Norwood,0.00610
+taxi_speeds,sdid,228,Sunset Park West,0.00606
+taxi_speeds,sdid,35,Brownsville,0.00606
+taxi_speeds,sdid,129,Jackson Heights,0.00606
+taxi_speeds,sdid,217,South Williamsburg,0.00605
+taxi_speeds,sdid,77,East New York/Pennsylvania Avenue,0.00605
+taxi_speeds,sdid,70,East Elmhurst,0.00599
+taxi_speeds,sdid,254,Williamsbridge/Olinville,0.00594
+taxi_speeds,sdid,38,Cambria Heights,0.00592
+taxi_speeds,sdid,81,Eastchester,0.00592
+taxi_speeds,sdid,14,Bay Ridge,0.00590
+taxi_speeds,sdid,71,East Flatbush/Farragut,0.00588
+taxi_speeds,sdid,29,Brighton Beach,0.00587
+taxi_speeds,sdid,241,Van Cortlandt Village,0.00587
+taxi_speeds,sdid,191,Queens Village,0.00583
+taxi_speeds,sdid,64,Douglaston,0.00583
+taxi_speeds,sdid,157,Maspeth,0.00580
+taxi_speeds,sdid,130,Jamaica,0.00580
+taxi_speeds,sdid,180,Ozone Park,0.00579
+taxi_speeds,sdid,122,Hollis,0.00578
+taxi_speeds,sdid,210,Sheepshead Bay,0.00578
+taxi_speeds,sdid,28,Briarwood/Jamaica Hills,0.00575
+taxi_speeds,sdid,259,Woodlawn/Wakefield,0.00574
+taxi_speeds,sdid,91,Flatlands,0.00572
+taxi_speeds,sdid,76,East New York,0.00571
+taxi_speeds,sdid,240,Van Cortlandt Park,0.00569
+taxi_speeds,sdid,258,Woodhaven,0.00568
+taxi_speeds,sdid,121,Hillcrest/Pomonok,0.00566
+taxi_speeds,sdid,197,Richmond Hill,0.00566
+taxi_speeds,sdid,135,Kew Gardens Hills,0.00564
+taxi_speeds,sdid,134,Kew Gardens,0.00560
+taxi_speeds,sdid,192,Queensboro Hill,0.00557
+taxi_speeds,sdid,19,Bellerose,0.00557
+taxi_speeds,sdid,173,North Corona,0.00557
+taxi_speeds,sdid,139,Laurelton,0.00552
+taxi_speeds,sdid,18,Bedford Park,0.00549
+taxi_speeds,sdid,72,East Flatbush/Remsen Village,0.00549
+taxi_speeds,sdid,16,Bayside,0.00547
+taxi_speeds,sdid,205,Saint Albans,0.00547
+taxi_speeds,sdid,89,Flatbush/Ditmas Park,0.00547
+taxi_speeds,sdid,227,Sunset Park East,0.00545
+taxi_speeds,sdid,11,Bath Beach,0.00544
+taxi_speeds,sdid,147,Longwood,0.00539
+taxi_speeds,sdid,198,Ridgewood,0.00535
+taxi_speeds,sdid,94,Fordham South,0.00534
+taxi_speeds,sdid,133,Kensington,0.00527
+taxi_speeds,sdid,39,Canarsie,0.00525
+taxi_speeds,sdid,78,East Tremont,0.00517
+taxi_speeds,sdid,169,Mount Hope,0.00515
+taxi_speeds,sdid,235,University Heights/Morris Heights,0.00514
+taxi_speeds,sdid,98,Fresh Meadows,0.00510
+taxi_speeds,sdid,20,Belmont,0.00507
+taxi_speeds,sdid,82,Elmhurst,0.00506
+taxi_speeds,sdid,102,Glendale,0.00504
+taxi_speeds,sdid,155,Marine Park/Mill Basin,0.00502
+taxi_speeds,sdid,69,East Concourse/Concourse Village,0.00499
+taxi_speeds,sdid,21,Bensonhurst East,0.00497
+taxi_speeds,sdid,136,Kingsbridge Heights,0.00497
+taxi_speeds,sdid,95,Forest Hills,0.00493
+taxi_speeds,sdid,167,Morrisania/Melrose,0.00488
+taxi_speeds,sdid,222,Starrett City,0.00482
+taxi_speeds,sdid,67,Dyker Heights,0.00480
+taxi_speeds,sdid,9,Auburndale,0.00479
+taxi_speeds,sdid,123,Homecrest,0.00477
+taxi_speeds,sdid,160,Middle Village,0.00472
+taxi_speeds,sdid,175,Oakland Gardens,0.00472
+taxi_speeds,sdid,47,Claremont/Bathgate,0.00472
+taxi_speeds,sdid,149,Madison,0.00469
+taxi_speeds,sdid,22,Bensonhurst West,0.00468
+taxi_speeds,sdid,165,Midwood,0.00468
+taxi_speeds,sdid,96,Forest Park/Highland Park,0.00461
+taxi_speeds,sdid,220,Spuyten Duyvil/Kingsbridge,0.00461
+taxi_speeds,sdid,119,Highbridge,0.00460
+taxi_speeds,sdid,73,East Flushing,0.00459
+taxi_speeds,sdid,55,Coney Island,0.00458
+taxi_speeds,sdid,15,Bay Terrace/Fort Totten,0.00456
+taxi_speeds,sdid,159,Melrose South,0.00445
+taxi_speeds,sdid,53,College Point,0.00441
+taxi_speeds,sdid,59,Crotona Park,0.00435
+taxi_speeds,sdid,178,Ocean Parkway South,0.00428
+taxi_speeds,sdid,168,Mott Haven/Port Morris,0.00427
+taxi_speeds,sdid,171,Murray Hill-Queens,0.00427
+taxi_speeds,sdid,108,Gravesend,0.00424
+taxi_speeds,sdid,26,Borough Park,0.00411
+taxi_speeds,sdid,92,Flushing,0.00408
+taxi_speeds,sdid,56,Corona,0.00398
+taxi_speeds,sdid,247,West Concourse,0.00373
+taxi_speeds,sdid,252,Whitestone,0.00363
+taxi_speeds,sdid,51,Co-Op City,0.00359
+taxi_speeds,sdid,60,Crotona Park East,0.00329
+taxi_speeds,sdid,196,Rego Park,0.00320
+taxi_speeds,sdid,57,Corona,0.00309
+taxi_speeds,sdid,93,Flushing Meadows-Corona Park,0.00177
+bus_speeds,sc,M66 (outside),M66 (outside),0.11193
+bus_speeds,sc,Q102 (outside),Q102 (outside),0.11173
+bus_speeds,sc,M106 (outside),M106 (outside),0.09730
+bus_speeds,sc,M72 (outside),M72 (outside),0.07322
+bus_speeds,sc,B11 (outside),B11 (outside),0.07249
+bus_speeds,sc,M79+ (outside),M79+ (outside),0.06842
+bus_speeds,sc,Q1 (outside),Q1 (outside),0.05047
+bus_speeds,sc,M96 (outside),M96 (outside),0.03863
+bus_speeds,sc,B84 (outside),B84 (outside),0.03852
+bus_speeds,sc,BX27 (outside),BX27 (outside),0.03237
+bus_speeds,sc,BX31 (outside),BX31 (outside),0.02943
+bus_speeds,sc,BX46 (outside),BX46 (outside),0.02845
+bus_speeds,sc,BX4 (outside),BX4 (outside),0.02693
+bus_speeds,sc,BX18A (outside),BX18A (outside),0.02250
+bus_speeds,sc,Q69 (outside),Q69 (outside),0.01915
+bus_speeds,sc,Q12 (outside),Q12 (outside),0.01874
+bus_speeds,sc,M86+ (outside),M86+ (outside),0.01636
+bus_speeds,sc,Q48 (outside),Q48 (outside),0.01617
+bus_speeds,sc,B4 (outside),B4 (outside),0.01581
+bus_speeds,sc,BX29 (outside),BX29 (outside),0.01481
+bus_speeds,sc,Q104 (outside),Q104 (outside),0.01442
+bus_speeds,sc,Q39 (outside),Q39 (outside),0.01220
+bus_speeds,sc,Q4 (outside),Q4 (outside),0.01161
+bus_speeds,sc,BX4A (outside),BX4A (outside),0.01097
+bus_speeds,sc,Q100 (outside),Q100 (outside),0.01030
+bus_speeds,sc,Q49 (outside),Q49 (outside),0.00976
+bus_speeds,sc,B16 (outside),B16 (outside),0.00974
+bus_speeds,sc,BX5 (outside),BX5 (outside),0.00549
+bus_speeds,sc,M35 (outside),M35 (outside),0.00477
+bus_speeds,sc,S81 (outside),S81 (outside),0.00397
+bus_speeds,sc,Q35 (outside),Q35 (outside),0.00205
+bus_speeds,sc,Q43 (outside),Q43 (outside),0.00131
+bus_speeds,sdid,Q102 (outside),Q102 (outside),0.02405
+bus_speeds,sdid,B84 (outside),B84 (outside),0.01936
+bus_speeds,sdid,BX5 (outside),BX5 (outside),0.01565
+bus_speeds,sdid,BX46 (outside),BX46 (outside),0.01502
+bus_speeds,sdid,Q69 (outside),Q69 (outside),0.01489
+bus_speeds,sdid,Q15 (outside),Q15 (outside),0.01461
+bus_speeds,sdid,M79+ (outside),M79+ (outside),0.01450
+bus_speeds,sdid,BX27 (outside),BX27 (outside),0.01445
+bus_speeds,sdid,BX18A (outside),BX18A (outside),0.01316
+bus_speeds,sdid,M35 (outside),M35 (outside),0.01284
+bus_speeds,sdid,M66 (outside),M66 (outside),0.01279
+bus_speeds,sdid,M106 (outside),M106 (outside),0.01278
+bus_speeds,sdid,Q49 (outside),Q49 (outside),0.01251
+bus_speeds,sdid,B57 (outside),B57 (outside),0.01249
+bus_speeds,sdid,BX4 (outside),BX4 (outside),0.01238
+bus_speeds,sdid,B31 (outside),B31 (outside),0.01199
+bus_speeds,sdid,BX31 (outside),BX31 (outside),0.01185
+bus_speeds,sdid,M72 (outside),M72 (outside),0.01170
+bus_speeds,sdid,Q1 (outside),Q1 (outside),0.01154
+bus_speeds,sdid,Q33 (outside),Q33 (outside),0.01147
+bus_speeds,sdid,BX24 (outside),BX24 (outside),0.01136
+bus_speeds,sdid,B11 (outside),B11 (outside),0.01091
+bus_speeds,sdid,Q48 (outside),Q48 (outside),0.01080
+bus_speeds,sdid,B16 (outside),B16 (outside),0.01053
+bus_speeds,sdid,S81 (outside),S81 (outside),0.01044
+bus_speeds,sdid,Q22 (outside),Q22 (outside),0.01009
+bus_speeds,sdid,M96 (outside),M96 (outside),0.00979
+bus_speeds,sdid,BX7 (outside),BX7 (outside),0.00975
+bus_speeds,sdid,Q43 (outside),Q43 (outside),0.00971
+bus_speeds,sdid,B74 (outside),B74 (outside),0.00931
+bus_speeds,sdid,B62 (outside),B62 (outside),0.00913
+bus_speeds,sdid,Q39 (outside),Q39 (outside),0.00887
+bus_speeds,sdid,Q4 (outside),Q4 (outside),0.00883
+bus_speeds,sdid,BX4A (outside),BX4A (outside),0.00859
+bus_speeds,sdid,BX15 (outside),BX15 (outside),0.00842
+bus_speeds,sdid,M86+ (outside),M86+ (outside),0.00836
+bus_speeds,sdid,Q100 (outside),Q100 (outside),0.00802
+bus_speeds,sdid,Q28 (outside),Q28 (outside),0.00796
+bus_speeds,sdid,BX8 (outside),BX8 (outside),0.00780
+bus_speeds,sdid,B63 (outside),B63 (outside),0.00778
+bus_speeds,sdid,B4 (outside),B4 (outside),0.00773
+bus_speeds,sdid,B65 (outside),B65 (outside),0.00765
+bus_speeds,sdid,Q70+ (outside),Q70+ (outside),0.00752
+bus_speeds,sdid,Q26 (outside),Q26 (outside),0.00752
+bus_speeds,sdid,Q13 (outside),Q13 (outside),0.00750
+bus_speeds,sdid,Q12 (outside),Q12 (outside),0.00743
+bus_speeds,sdid,Q50 (outside),Q50 (outside),0.00734
+bus_speeds,sdid,S94 (outside),S94 (outside),0.00728
+bus_speeds,sdid,B17 (outside),B17 (outside),0.00724
+bus_speeds,sdid,B83 (outside),B83 (outside),0.00712
+bus_speeds,sdid,Q19 (outside),Q19 (outside),0.00694
+bus_speeds,sdid,Q35 (outside),Q35 (outside),0.00688
+bus_speeds,sdid,Q36 (outside),Q36 (outside),0.00668
+bus_speeds,sdid,M116 (outside),M116 (outside),0.00668
+bus_speeds,sdid,Q47 (outside),Q47 (outside),0.00663
+bus_speeds,sdid,Q110 (outside),Q110 (outside),0.00659
+bus_speeds,sdid,BX25 (outside),BX25 (outside),0.00655
+bus_speeds,sdid,B38 (outside),B38 (outside),0.00653
+bus_speeds,sdid,B42 (outside),B42 (outside),0.00644
+bus_speeds,sdid,BX10 (outside),BX10 (outside),0.00642
+bus_speeds,sdid,B82+ (outside),B82+ (outside),0.00622
+bus_speeds,sdid,BX20 (outside),BX20 (outside),0.00618
+bus_speeds,sdid,Q31 (outside),Q31 (outside),0.00618
+bus_speeds,sdid,S42 (outside),S42 (outside),0.00615
+bus_speeds,sdid,Q52+ (outside),Q52+ (outside),0.00615
+bus_speeds,sdid,Q30 (outside),Q30 (outside),0.00610
+bus_speeds,sdid,BX17 (outside),BX17 (outside),0.00602
+bus_speeds,sdid,Q59 (outside),Q59 (outside),0.00600
+bus_speeds,sdid,S46 (outside),S46 (outside),0.00595
+bus_speeds,sdid,BX12+ (outside),BX12+ (outside),0.00577
+bus_speeds,sdid,BX21 (outside),BX21 (outside),0.00554
+bus_speeds,sdid,S89 (outside),S89 (outside),0.00546
+bus_speeds,sdid,B61 (outside),B61 (outside),0.00544
+bus_speeds,sdid,Q56 (outside),Q56 (outside),0.00538
+bus_speeds,sdid,Q7 (outside),Q7 (outside),0.00538
+bus_speeds,sdid,Q112 (outside),Q112 (outside),0.00534
+bus_speeds,sdid,Q76 (outside),Q76 (outside),0.00531
+bus_speeds,sdid,BX35 (outside),BX35 (outside),0.00527
+bus_speeds,sdid,Q111 (outside),Q111 (outside),0.00517
+bus_speeds,sdid,Q64 (outside),Q64 (outside),0.00509
+bus_speeds,sdid,Q38 (outside),Q38 (outside),0.00507
+bus_speeds,sdid,BX36 (outside),BX36 (outside),0.00504
+bus_speeds,sdid,BX22 (outside),BX22 (outside),0.00502
+bus_speeds,sdid,BX18B (outside),BX18B (outside),0.00502
+bus_speeds,sdid,B9 (outside),B9 (outside),0.00497
+bus_speeds,sdid,Q104 (outside),Q104 (outside),0.00494
+bus_speeds,sdid,BX6+ (outside),BX6+ (outside),0.00483
+bus_speeds,sdid,B44+ (outside),B44+ (outside),0.00481
+bus_speeds,sdid,Q103 (outside),Q103 (outside),0.00474
+bus_speeds,sdid,Q23 (outside),Q23 (outside),0.00473
+bus_speeds,sdid,B82 (outside),B82 (outside),0.00469
+bus_speeds,sdid,Q5 (outside),Q5 (outside),0.00459
+bus_speeds,sdid,B6 (outside),B6 (outside),0.00457
+bus_speeds,sdid,Q27 (outside),Q27 (outside),0.00456
+bus_speeds,sdid,Q2 (outside),Q2 (outside),0.00453
+bus_speeds,sdid,BX19 (outside),BX19 (outside),0.00451
+bus_speeds,sdid,BX29 (outside),BX29 (outside),0.00451
+bus_speeds,sdid,B15 (outside),B15 (outside),0.00449
+bus_speeds,sdid,B60 (outside),B60 (outside),0.00444
+bus_speeds,sdid,Q6 (outside),Q6 (outside),0.00438
+bus_speeds,sdid,B48 (outside),B48 (outside),0.00425
+bus_speeds,sdid,BX26 (outside),BX26 (outside),0.00425
+bus_speeds,sdid,B25 (outside),B25 (outside),0.00418
+bus_speeds,sdid,Q18 (outside),Q18 (outside),0.00415
+bus_speeds,sdid,B8 (outside),B8 (outside),0.00412
+bus_speeds,sdid,BX23 (outside),BX23 (outside),0.00408
+bus_speeds,sdid,Q83 (outside),Q83 (outside),0.00401
+bus_speeds,sdid,B2 (outside),B2 (outside),0.00391
+bus_speeds,sdid,B41 (outside),B41 (outside),0.00388
+bus_speeds,sdid,BX2 (outside),BX2 (outside),0.00380
+bus_speeds,sdid,Q77 (outside),Q77 (outside),0.00374
+bus_speeds,sdid,B13 (outside),B13 (outside),0.00374
+bus_speeds,sdid,B43 (outside),B43 (outside),0.00368
+bus_speeds,sdid,S52 (outside),S52 (outside),0.00368
+bus_speeds,sdid,B67 (outside),B67 (outside),0.00366
+bus_speeds,sdid,BX3 (outside),BX3 (outside),0.00365
+bus_speeds,sdid,Q17 (outside),Q17 (outside),0.00364
+bus_speeds,sdid,Q67 (outside),Q67 (outside),0.00361
+bus_speeds,sdid,S40 (outside),S40 (outside),0.00354
+bus_speeds,sdid,Q41 (outside),Q41 (outside),0.00345
+bus_speeds,sdid,B37 (outside),B37 (outside),0.00339
+bus_speeds,sdid,BX33 (outside),BX33 (outside),0.00330
+bus_speeds,sdid,BX39 (outside),BX39 (outside),0.00329
+bus_speeds,sdid,B36 (outside),B36 (outside),0.00328
+bus_speeds,sdid,B69 (outside),B69 (outside),0.00327
+bus_speeds,sdid,M100 (outside),M100 (outside),0.00325
+bus_speeds,sdid,Q85 (outside),Q85 (outside),0.00307
+bus_speeds,sdid,BX6 (outside),BX6 (outside),0.00305
+bus_speeds,sdid,Q11 (outside),Q11 (outside),0.00303
+bus_speeds,sdid,BX38 (outside),BX38 (outside),0.00289
+bus_speeds,sdid,Q55 (outside),Q55 (outside),0.00283
+bus_speeds,sdid,B68 (outside),B68 (outside),0.00282
+bus_speeds,sdid,Q54 (outside),Q54 (outside),0.00271
+bus_speeds,sdid,Q29 (outside),Q29 (outside),0.00269
+bus_speeds,sdid,B46 (outside),B46 (outside),0.00265
+bus_speeds,sdid,Q42 (outside),Q42 (outside),0.00262
+bus_speeds,sdid,Q16 (outside),Q16 (outside),0.00258
+bus_speeds,sdid,Q53+ (outside),Q53+ (outside),0.00251
+bus_speeds,sdid,B20 (outside),B20 (outside),0.00237
+bus_speeds,sdid,Q88 (outside),Q88 (outside),0.00232
+bus_speeds,sdid,B14 (outside),B14 (outside),0.00230
+bus_speeds,sdid,M98 (outside),M98 (outside),0.00227
+bus_speeds,sdid,BX34 (outside),BX34 (outside),0.00223
+bus_speeds,sdid,Q58 (outside),Q58 (outside),0.00223
+bus_speeds,sdid,B3 (outside),B3 (outside),0.00221
+bus_speeds,sdid,B103 (outside),B103 (outside),0.00212
+bus_speeds,sdid,B44 (outside),B44 (outside),0.00212
+bus_speeds,sdid,Q113 (outside),Q113 (outside),0.00199
+bus_speeds,sdid,BX41 (outside),BX41 (outside),0.00198
+bus_speeds,sdid,B70 (outside),B70 (outside),0.00190
+bus_speeds,sdid,BX16 (outside),BX16 (outside),0.00187
+bus_speeds,sdid,Q25 (outside),Q25 (outside),0.00186
+bus_speeds,sdid,Q9 (outside),Q9 (outside),0.00169
+bus_speeds,sdid,S62 (outside),S62 (outside),0.00162
+bus_speeds,sdid,BX30 (outside),BX30 (outside),0.00160
+bus_speeds,sdid,BX9 (outside),BX9 (outside),0.00156
+bus_speeds,sdid,BX40 (outside),BX40 (outside),0.00143
+bus_speeds,sdid,Q44+ (outside),Q44+ (outside),0.00142
+bus_speeds,sdid,BX42 (outside),BX42 (outside),0.00136
+bus_speeds,sdid,S48 (outside),S48 (outside),0.00132
+bus_speeds,sdid,B54 (outside),B54 (outside),0.00126
+bus_speeds,sdid,M125 (outside),M125 (outside),0.00118
+bus_speeds,sdid,S55 (outside),S55 (outside),0.00113
+bus_speeds,sdid,B47 (outside),B47 (outside),0.00111
+subway_system,sc,50118-CR,Northeast Illinois Regional Commuter Railroad Corporation (CR),0.25780
+subway_system,sc,90015-LR,City and County of San Francisco (LR),0.23657
+subway_system,sc,80001-LR,Utah Transit Authority (LR),0.10548
+subway_system,sc,30019-HR,Southeastern Pennsylvania Transportation Authority (HR),0.10273
+subway_system,sc,10003-HR,Massachusetts Bay Transportation Authority (HR),0.10248
+subway_system,sc,40022-HR,Metropolitan Atlanta Rapid Transit Authority (HR),0.09038
+subway_system,sc,60008-LR,"Metropolitan Transit Authority of Harris County, Texas  (LR)",0.06139
+subway_system,sc,30019-CR,Southeastern Pennsylvania Transportation Authority (CR),0.03955
+subway_system,sc,8-LR,Tri-County Metropolitan Transportation District of Oregon (LR),0.00363
+subway_system,sdid,90015-LR,City and County of San Francisco (LR),0.07790
+subway_system,sdid,50118-CR,Northeast Illinois Regional Commuter Railroad Corporation (CR),0.07377
+subway_system,sdid,80001-LR,Utah Transit Authority (LR),0.06673
+subway_system,sdid,90003-HR,San Francisco Bay Area Rapid Transit District (HR),0.06096
+subway_system,sdid,10003-CR,Massachusetts Bay Transportation Authority (CR),0.05901
+subway_system,sdid,10003-HR,Massachusetts Bay Transportation Authority (HR),0.05805
+subway_system,sdid,30019-CR,Southeastern Pennsylvania Transportation Authority (CR),0.05406
+subway_system,sdid,40022-HR,Metropolitan Atlanta Rapid Transit Authority (HR),0.05279
+subway_system,sdid,90154-LR,Los Angeles County Metropolitan Transportation Authority  (LR),0.05275
+subway_system,sdid,50066-HR,Chicago Transit Authority (HR),0.05100
+subway_system,sdid,60056-LR,Dallas Area Rapid Transit (LR),0.05073
+subway_system,sdid,60008-LR,"Metropolitan Transit Authority of Harris County, Texas  (LR)",0.04776
+subway_system,sdid,50027-LR,Metro Transit  (LR),0.04773
+subway_system,sdid,40034-HR,County of Miami-Dade  (HR),0.04726
+subway_system,sdid,30030-HR,Washington Metropolitan Area Transit Authority (HR),0.04559
+subway_system,sdid,90026-LR,San Diego Metropolitan Transit System (LR),0.04342
+subway_system,sdid,8-LR,Tri-County Metropolitan Transportation District of Oregon (LR),0.03147
+subway_system,sdid,30019-HR,Southeastern Pennsylvania Transportation Authority (HR),0.02946
+subway_system,sdid,90154-HR,Los Angeles County Metropolitan Transportation Authority  (HR),0.02425
+subway_system,sdid,10003-LR,Massachusetts Bay Transportation Authority (LR),0.01613
+subway_system,sdid,40-LR,Central Puget Sound Regional Transit Authority (LR),0.00918

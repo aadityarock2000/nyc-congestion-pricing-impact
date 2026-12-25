@@ -1,0 +1,135 @@
+{
+  "subway": {
+    "label": "Subway entries, stations inside the zone",
+    "verdict": "inconclusive",
+    "verdict_reason": "Methods or checks disagree, or the interval is too wide",
+    "effect_pct": -1.382652535108473,
+    "ci_pct": [
+      -4.9892630131934546,
+      2.360864986887121
+    ],
+    "p_value": 0.4598716727688941,
+    "se_units": 0.010683483111522665,
+    "se_time": 0.015420770201875121,
+    "by_method_pct": {
+      "did": -1.382652535108473,
+      "sc": 2.580715518118867,
+      "sdid": 0.8368860097438341
+    },
+    "placebo_year_pct": 5.792730574246761,
+    "drift_adjusted_pct": -6.782491642296209,
+    "breakdown_m": 0.0,
+    "n_treated": 64,
+    "n_control": 165,
+    "n_excluded": 16,
+    "data_through": "2026-12-06",
+    "riders": {
+      "actual_entries_per_day": 1456911.0471285307,
+      "effect_entries_per_day": -20426.444277026923,
+      "ci": [
+        -76506.2205754777,
+        33602.39560905844
+      ]
+    }
+  },
+  "crossings": {
+    "label": "Vehicles through the two MTA tunnels into the zone",
+    "verdict": "inconclusive",
+    "verdict_reason": "Methods or checks disagree, or the interval is too wide",
+    "effect_pct": -2.57855093401005,
+    "ci_pct": [
+      -5.169310161951644,
+      0.08298742027373748
+    ],
+    "p_value": 0.05710432902207237,
+    "se_units": 0.007578958391506268,
+    "se_time": 0.01094365897540093,
+    "by_method_pct": {
+      "did": -2.57855093401005,
+      "sc": -2.902778395836247,
+      "sdid": -2.9161933867480743
+    },
+    "placebo_year_pct": -1.0572222975519385,
+    "drift_adjusted_pct": -1.5375843207406443,
+    "breakdown_m": 0.0,
+    "n_treated": 2,
+    "n_control": 5,
+    "n_excluded": 0,
+    "data_through": "2026-11-29"
+  },
+  "taxi_speeds": {
+    "label": "Uber and Lyft speeds on short trips within the zone",
+    "verdict": "supported",
+    "verdict_reason": "Interval excludes zero, methods agree, survives the drift check",
+    "effect_pct": 2.0805872305795505,
+    "ci_pct": [
+      0.3807536396010429,
+      3.8092055649700556
+    ],
+    "p_value": 0.016742597036441056,
+    "se_units": 0.001694733073791325,
+    "se_time": 0.008294260735956495,
+    "by_method_pct": {
+      "did": 2.0805872305795505,
+      "sc": 2.5150446499061143,
+      "sdid": 2.6835596520073004
+    },
+    "placebo_year_pct": -0.826684984207971,
+    "drift_adjusted_pct": 2.931506539157814,
+    "breakdown_m": 0.45780147651809616,
+    "n_treated": 38,
+    "n_control": 164,
+    "n_excluded": 9,
+    "data_through": "2026-10-25"
+  },
+  "bus_speeds": {
+    "label": "Bus speeds on route segments inside the zone",
+    "verdict": "supported",
+    "verdict_reason": "Interval excludes zero, methods agree, survives the drift check",
+    "effect_pct": 1.6698434705747345,
+    "ci_pct": [
+      0.45974286072856063,
+      2.894520501226406
+    ],
+    "p_value": 0.007558170280397344,
+    "se_units": 0.003768708038639144,
+    "se_time": 0.004643068688761062,
+    "by_method_pct": {
+      "did": 1.6698434705747345,
+      "sc": 0.7073601742654391,
+      "sdid": 0.9145881698634186
+    },
+    "placebo_year_pct": -0.3657835677892559,
+    "drift_adjusted_pct": 2.0431003637680965,
+    "breakdown_m": 1.251696068841393,
+    "n_treated": 33,
+    "n_control": 218,
+    "n_excluded": 21,
+    "data_through": "2026-11-01"
+  },
+  "subway_system": {
+    "label": "Total subway trips, New York vs other US rail systems",
+    "verdict": "inconclusive",
+    "verdict_reason": "Methods or checks disagree, or the interval is too wide",
+    "effect_pct": -3.4203706284416864,
+    "ci_pct": [
+      -23.945345394725244,
+      22.643707449046175
+    ],
+    "p_value": 0.7647154994191068,
+    "se_units": 0.11388747685610046,
+    "se_time": 0.014064714058293437,
+    "by_method_pct": {
+      "did": -3.4203706284416864,
+      "sc": -2.5620744449741517,
+      "sdid": -0.44217236678791494
+    },
+    "placebo_year_pct": 0.3959336665833202,
+    "drift_adjusted_pct": -3.801253851275511,
+    "breakdown_m": 0.0,
+    "n_treated": 1,
+    "n_control": 21,
+    "n_excluded": 37,
+    "data_through": "2026-10-01"
+  }
+}
