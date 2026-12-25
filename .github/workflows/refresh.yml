@@ -1,0 +1,53 @@
+name: Monthly refresh
+on:
+  schedule:
+    - cron: "17 9 15 * *"   # the 15th: trip records for a month appear about five weeks later
+  workflow_dispatch:
+
+permissions:
+  actions: read      # to fetch the previous MLflow history
+  contents: write
+
+concurrency:
+  group: refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - run: uv sync --locked --all-extras
+      - name: Restore MLflow history from the last successful run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh run list --workflow refresh.yml --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          if [ -n "$last" ]; then gh run download "$last" --name mlflow || echo "No earlier history"; fi
+      - name: Download new data
+        run: uv run cpricing refresh
+        env:
+          SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}   # optional, raises rate limits
+      - name: Re-estimate and log to MLflow
+        run: uv run cpricing analyze
+      - name: Rebuild figures and the README table
+        run: uv run cpricing report
+      - name: Test before publishing
+        run: uv run pytest
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mlflow
+          path: |
+            mlflow.db
+            mlartifacts
+      - name: Commit updated data and results
+        run: |
+          git config user.name "aadityarock2000"
+          git config user.email "63511536+aadityarock2000@users.noreply.github.com"
+          git add data/processed results docs/img README.md
+          git diff --cached --quiet && echo "Nothing new" && exit 0
+          git commit -m "Refresh data and results ($(date -u +%Y-%m-%d))"
+          git push
