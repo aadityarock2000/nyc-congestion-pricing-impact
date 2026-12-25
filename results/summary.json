@@ -10,11 +10,11 @@
     ],
     "p_value": 0.4598716727688941,
     "se_units": 0.010683483111522665,
-    "se_time": 0.015420770201875121,
+    "se_time": 0.015420770201875123,
     "by_method_pct": {
       "did": -1.382652535108473,
-      "sc": 2.580715518118867,
-      "sdid": 0.8368860097438341
+      "sc": 2.5807155181189674,
+      "sdid": 0.8368860097437135
     },
     "placebo_year_pct": 5.792730574246761,
     "drift_adjusted_pct": -6.782491642296209,
@@ -38,19 +38,19 @@
     "verdict_reason": "Methods or checks disagree, or the interval is too wide",
     "effect_pct": -2.57855093401005,
     "ci_pct": [
-      -5.169310161951644,
-      0.08298742027373748
+      -5.169310161951646,
+      0.08298742027373852
     ],
-    "p_value": 0.05710432902207237,
+    "p_value": 0.0571043290220725,
     "se_units": 0.007578958391506268,
-    "se_time": 0.01094365897540093,
+    "se_time": 0.010943658975400939,
     "by_method_pct": {
       "did": -2.57855093401005,
-      "sc": -2.902778395836247,
-      "sdid": -2.9161933867480743
+      "sc": -2.9027783958362385,
+      "sdid": -2.916193386748044
     },
-    "placebo_year_pct": -1.0572222975519385,
-    "drift_adjusted_pct": -1.5375843207406443,
+    "placebo_year_pct": -1.0572222975519383,
+    "drift_adjusted_pct": -1.5375843207406446,
     "breakdown_m": 0.0,
     "n_treated": 2,
     "n_control": 5,
@@ -61,22 +61,22 @@
     "label": "Uber and Lyft speeds on short trips within the zone",
     "verdict": "supported",
     "verdict_reason": "Interval excludes zero, methods agree, survives the drift check",
-    "effect_pct": 2.0805872305795505,
+    "effect_pct": 2.080587230579551,
     "ci_pct": [
-      0.3807536396010429,
-      3.8092055649700556
+      0.3807536396010426,
+      3.809205564970057
     ],
-    "p_value": 0.016742597036441056,
-    "se_units": 0.001694733073791325,
-    "se_time": 0.008294260735956495,
+    "p_value": 0.016742597036441088,
+    "se_units": 0.0016947330737913247,
+    "se_time": 0.008294260735956498,
     "by_method_pct": {
-      "did": 2.0805872305795505,
-      "sc": 2.5150446499061143,
-      "sdid": 2.6835596520073004
+      "did": 2.080587230579551,
+      "sc": 2.515044649906109,
+      "sdid": 2.6835596520072937
     },
-    "placebo_year_pct": -0.826684984207971,
+    "placebo_year_pct": -0.8266849842079713,
     "drift_adjusted_pct": 2.931506539157814,
-    "breakdown_m": 0.45780147651809616,
+    "breakdown_m": 0.45780147651809555,
     "n_treated": 38,
     "n_control": 164,
     "n_excluded": 9,
@@ -86,22 +86,22 @@
     "label": "Bus speeds on route segments inside the zone",
     "verdict": "supported",
     "verdict_reason": "Interval excludes zero, methods agree, survives the drift check",
-    "effect_pct": 1.6698434705747345,
+    "effect_pct": 1.669843470574734,
     "ci_pct": [
       0.45974286072856063,
-      2.894520501226406
+      2.8945205012264053
     ],
-    "p_value": 0.007558170280397344,
-    "se_units": 0.003768708038639144,
+    "p_value": 0.007558170280397356,
+    "se_units": 0.0037687080386391435,
     "se_time": 0.004643068688761062,
     "by_method_pct": {
-      "did": 1.6698434705747345,
-      "sc": 0.7073601742654391,
-      "sdid": 0.9145881698634186
+      "did": 1.669843470574734,
+      "sc": 0.7073601742655035,
+      "sdid": 0.9145881698634056
     },
-    "placebo_year_pct": -0.3657835677892559,
+    "placebo_year_pct": -0.3657835677892561,
     "drift_adjusted_pct": 2.0431003637680965,
-    "breakdown_m": 1.251696068841393,
+    "breakdown_m": 1.2516960688413923,
     "n_treated": 33,
     "n_control": 218,
     "n_excluded": 21,
@@ -111,20 +111,20 @@
     "label": "Total subway trips, New York vs other US rail systems",
     "verdict": "inconclusive",
     "verdict_reason": "Methods or checks disagree, or the interval is too wide",
-    "effect_pct": -3.4203706284416864,
+    "effect_pct": -3.4203706284416873,
     "ci_pct": [
       -23.945345394725244,
       22.643707449046175
     ],
-    "p_value": 0.7647154994191068,
-    "se_units": 0.11388747685610046,
-    "se_time": 0.014064714058293437,
+    "p_value": 0.7647154994191065,
+    "se_units": 0.11388747685610047,
+    "se_time": 0.01406471405829353,
     "by_method_pct": {
-      "did": -3.4203706284416864,
-      "sc": -2.5620744449741517,
-      "sdid": -0.44217236678791494
+      "did": -3.4203706284416873,
+      "sc": -2.5620744449740935,
+      "sdid": -0.4421723667880918
     },
-    "placebo_year_pct": 0.3959336665833202,
+    "placebo_year_pct": 0.3959336665833188,
     "drift_adjusted_pct": -3.801253851275511,
     "breakdown_m": 0.0,
     "n_treated": 1,
